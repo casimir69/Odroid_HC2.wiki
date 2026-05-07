@@ -1,6 +1,7 @@
 # Installation Open Media Vault sur ODROID HC2 et HC4
 Installation d'OMV7 sur une distribution DietPi (bookworm)
 
+## Si vous rencontrez un problème de mise à jour de package ou plus simplement d'accès à Internet sur à l'installation d'OMV sur une DietPi
 Attention un problème avec "systemd-resolved" risque de se poser (conflit entre resolved et ifupdown) donc il est important de désactiver resolved en utilisant les commandes suivantes :
 
 Vérifions que le service "systemd-resolved" est bien démarré
