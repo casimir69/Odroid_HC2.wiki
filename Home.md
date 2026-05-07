@@ -3,9 +3,9 @@ Installation d'OMV7 sur une distribution DietPi (bookworm)
 
 Attention un problème avec "systemd-resolved" risque de se poser (conflit entre resolved et ifupdown) donc il est important de désactiver resolved en utilisant la commande
 
-`sudo systemctl stop systemd-resolved
+`sudo systemctl stop systemd-resolved`
 
-sudo systemctl disable systemd-resolved`
+`sudo systemctl disable systemd-resolved`
 
 Puis reconfigurer le resolv.conf
 
