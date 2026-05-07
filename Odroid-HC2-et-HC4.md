@@ -1,7 +1,11 @@
 # Installation Open Media Vault sur ODROID HC2 et HC4
+En préambule, la version d'OMV que vous installerez est dépendante de la version de Debian/Armbian.
+
+Si vous installez une Debian/Armbien en version 12 (bookworm), le script d'installation OMV installera la version 7 de celui-ci, si vous installez une Debian/Armbian en version 13 c'est la version 8 d'OMV qui sera installé.
+
 Installation d'OMV7 sur une distribution DietPi (bookworm)
 
-J'ai constaté après différentes installation d'OMV 8 sous Armbian 13 (Trixie) que la stabilité n'était pas encore au rendez-vous (perte de l'interface graphique ...) et comme j'ai besoin de NAS qui soient stables, j'ai préféré revenir à Armbian 12 (bookworm) avec OMV 7 qui lui a fait ces preuves. De plus les mises à jour sont toujours disponibles en ce mois de mai 2026.
+J'ai constaté après différentes installation d'OMV 8 sous Armbian 13 (Trixie) que la stabilité n'était pas encore au rendez-vous (perte de l'interface graphique et autres...) et comme j'ai besoin de NAS qui soient stables, j'ai préféré revenir à Armbian 12 (bookworm) avec OMV 7 qui lui a fait ces preuves. De plus, les mises à jour sont toujours disponibles en ce mois de mai 2026.
 
 ## Si vous rencontrez un problème de mise à jour de package ou plus simplement d'accès à Internet suite à l'installation d'OMV sur une DietPi
 Attention un problème avec "systemd-resolved" risque de se poser (conflit entre resolved et ifupdown) donc il est important de désactiver resolved en utilisant les commandes suivantes :
