@@ -1,7 +1,11 @@
-# Installation Open Media Vault sur ODROID HC2 et HC4
+# Liens
+- https://github.com/OpenMediaVault-Plugin-Developers/installScript
+
+# Installation Open Media Vault sur Odroid HC2 et HC4
 En préambule, la version d'OMV que vous installerez est dépendante de la version de Debian/Armbian.
 
-- Si vous installez une Debian/Armbien en version 12 (bookworm), le script d'installation OMV installera la version 7 de celui-ci, si vous installez une Debian/Armbian en version 13 c'est la version 8 d'OMV qui sera installé.
+- Si vous installez une Debian/Armbien en version 12 (bookworm), le script d'installation OMV installera la version 7 de celui-ci, si vous installez une Debian/Armbian en version 13 c'est la version 8 d'OMV qui sera installée.
+/!\ Attention la version OMV7 est maintenant en fin de vie donc le script d'installation a changé
 
 ## Installation de DietPi 12 sur Odroid HC2/HC4
 
@@ -10,6 +14,9 @@ En préambule, la version d'OMV que vous installerez est dépendante de la versi
 - Remplacer le serveur SSH "Dropbear" par "OpenSSH" via "dietpi-software" puis "SSH Server", ne pas oublier "Install" pour valider le chaangement.
 
 ## Installation d'OMV7 sur une distribution DietPi (bookworm)
+
+script d'installation
+Debian 12 : OMV7 : sudo wget -O - https://github.com/OpenMediaVault-Plugin-Developers/installScript/raw/master/installOld7 | sudo bash
 
 J'ai constaté après différentes installation d'OMV 8 sous Armbian 13 (Trixie) que la stabilité n'était pas encore au rendez-vous (perte de l'interface graphique et autres...) et comme j'ai besoin de NAS qui soient stables, j'ai préféré revenir à Armbian 12 (bookworm) avec OMV 7 qui lui a fait ces preuves. De plus, les mises à jour sont toujours disponibles en ce mois de mai 2026.
 
