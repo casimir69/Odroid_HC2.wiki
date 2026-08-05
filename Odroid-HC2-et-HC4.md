@@ -7,7 +7,7 @@ En préambule, la version d'OMV que vous installerez est dépendante de la versi
 
 - Configurer la couche réseaux
 - Configurer le hostname du NAS
-- Remplacer le serveur SSH "Dropbear" par "OpenSSH" via le menu "dietpi-config"
+- Remplacer le serveur SSH "Dropbear" par "OpenSSH" via "dietpi-software" puis "SSH Server", ne pas oublier "Install" pour valider le chaangement.
 
 ## Installation d'OMV7 sur une distribution DietPi (bookworm)
 
