@@ -3,6 +3,12 @@ En préambule, la version d'OMV que vous installerez est dépendante de la versi
 
 Si vous installez une Debian/Armbien en version 12 (bookworm), le script d'installation OMV installera la version 7 de celui-ci, si vous installez une Debian/Armbian en version 13 c'est la version 8 d'OMV qui sera installé.
 
+Installation de DietPi 12 sur Odroid HC2/HC4
+
+-Configurer la couche réseaux
+-Configurer le hostname du NAS
+-Remplacer le serveur SSH "Dropbear" par "OpenSSH" via le menu "dietpi-config"
+
 Installation d'OMV7 sur une distribution DietPi (bookworm)
 
 J'ai constaté après différentes installation d'OMV 8 sous Armbian 13 (Trixie) que la stabilité n'était pas encore au rendez-vous (perte de l'interface graphique et autres...) et comme j'ai besoin de NAS qui soient stables, j'ai préféré revenir à Armbian 12 (bookworm) avec OMV 7 qui lui a fait ces preuves. De plus, les mises à jour sont toujours disponibles en ce mois de mai 2026.
