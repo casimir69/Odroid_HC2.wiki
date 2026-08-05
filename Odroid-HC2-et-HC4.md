@@ -5,7 +5,7 @@
 En préambule, la version d'OMV que vous installerez est dépendante de la version de Debian/Armbian.
 
 - Si vous installez une Debian/Armbien en version 12 (bookworm), le script d'installation OMV installera la version 7 de celui-ci, si vous installez une Debian/Armbian en version 13 c'est la version 8 d'OMV qui sera installée.
-/!\ Attention la version OMV7 est maintenant en fin de vie donc le script d'installation a changé
+-  Attention la version OMV7 est maintenant en fin de vie donc le script d'installation a changé
 
 ## Installation de DietPi 12 sur Odroid HC2/HC4
 
