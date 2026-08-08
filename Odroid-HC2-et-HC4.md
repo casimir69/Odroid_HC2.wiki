@@ -7,9 +7,10 @@ En préambule, la version d'OMV que vous installerez est dépendante de la versi
 - Si vous installez une Debian/Armbien en version 12 (bookworm), le script d'installation OMV installera la version 7 de celui-ci, si vous installez une Debian/Armbian en version 13 c'est la version 8 d'OMV qui sera installée.
 -  Attention la version OMV7 est maintenant en fin de vie donc le script d'installation a changé
 
-## Installation de DietPi 12 sur Odroid HC2/HC4
+## Installation d'Armbian (debian 12) sur Odroid HC2/HC4
 
 - Configurer la couche réseaux
+-- Netplan (modifier le fichier .yaml présent 
 - Configurer le hostname du NAS
 - Remplacer le serveur SSH "Dropbear" par "OpenSSH" via "dietpi-software" puis "SSH Server", ne pas oublier "Install" pour valider le chaangement.
 
