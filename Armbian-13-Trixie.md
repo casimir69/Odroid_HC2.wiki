@@ -34,22 +34,28 @@
 6. Relancer votre session SSH avec la nouvelle IP
 ## Installation ngnix / php / maria-db / PhpMyAdmin
 1. Mise à jour de l'OS
+
 `sudo apt update && sudo apt upgrade -y`
 
 2. Installation de nginx et php
+
 `sudo apt install nginx php-fpm php-mysql -y`
 
 3. Relancer le service nginx
-sudo systemctl status nginx
+
+`sudo systemctl status nginx`
 
 4. Installation de MariaDB
-sudo apt install mariadb-server -y
+
+`sudo apt install mariadb-server -y`
 
 5. Sécurisation de MariaDB
-sudo mariadb-secure-installation
+
+`sudo mariadb-secure-installation`
 
 6. Installation phpMyAdmin
-sudo apt install phpmyadmin php-mbstring php-zip php-gd php-json php-curl -y
+
+`sudo apt install phpmyadmin php-mbstring php-zip php-gd php-json php-curl -y`
 
     Important pendant l'installation : Un écran bleu va s'ouvrir pour vous demander quel serveur web configurer automatiquement (apache2 ou lighttpd). Comme vous utilisez Nginx, ne cochez aucun serveur (ne appuyez pas sur Espace pour en sélectionner un), faites simplement tabulation pour aller sur OK et validez. Nginx n'est pas géré nativement par l'installateur interactif.
 
@@ -58,7 +64,7 @@ sudo apt install phpmyadmin php-mbstring php-zip php-gd php-json php-curl -y
 Pour rendre phpMyAdmin accessible via votre serveur Nginx, créez un lien symbolique vers le dossier web par défaut (/var/www/html) :
 Bash
 
-sudo ln -s /usr/share/phpmyadmin /var/www/html/phpmyadmin
+`sudo ln -s /usr/share/phpmyadmin /var/www/html/phpmyadmin`
 
 Vous pourrez ensuite accéder à l'interface de gestion via votre navigateur à l'adresse :
 
