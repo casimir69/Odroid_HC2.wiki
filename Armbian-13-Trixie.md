@@ -1,8 +1,8 @@
 ## Configuration réseau
-Créer un nouveau fichier pour la nouvelle configuration de la carte réseau
+1. Créer un nouveau fichier pour la nouvelle configuration de la carte réseau
 `sudo nano /etc/netplan/20-static-ip.yaml`
 
-Coller et adapter la configuration ci-dessous
+2. Coller et adapter la configuration ci-dessous
 `network:
   version: 2
   renderer: networkd
@@ -17,14 +17,14 @@ Coller et adapter la configuration ci-dessous
         addresses:
         - 192.168.1.254`
 
-Supprimer l'ancienne configuration en DHCP
+3. Supprimer l'ancienne configuration en DHCP
 `sudo rm /etc/netplan/10-dhcp-all-interfaces.yaml`
 
-Modifier les permissions du fichier de configuration de Netplan
+4. Modifier les permissions du fichier de configuration de Netplan
 `sudo chmod 600 /etc/netplan/20-static-ip.yaml`
 
-Appliquer votre nouvelle configuration
+5. Appliquer votre nouvelle configuration
 `sudo netplan apply`
 
-Relancer votre session SSH avec la nouvelle IP
+6. Relancer votre session SSH avec la nouvelle IP
 
